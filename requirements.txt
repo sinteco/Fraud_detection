@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+shap
+jupyter
+imbalanced-learn
+pytest
+flake8
+black
