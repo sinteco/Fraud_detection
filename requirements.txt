@@ -9,3 +9,4 @@ imbalanced-learn
 pytest
 flake8
 black
+xgboost
